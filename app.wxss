@@ -1,0 +1,4 @@
+page{background:#f5f5f5;color:#1e1e1e;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.nav{height:120rpx;background:#f6f4f2;border-bottom:1rpx solid #e5e1dc;display:flex;align-items:center;justify-content:center;position:sticky;top:0;z-index:10}.back{position:absolute;left:26rpx;font-size:46rpx;color:#8a6f4a}.nav-title{font-size:44rpx;font-weight:600}
+.container{padding:26rpx}
+.card{background:#fff;border:1rpx solid #ece7df;border-radius:16rpx;overflow:hidden}

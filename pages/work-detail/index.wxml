@@ -1,0 +1,12 @@
+<view class="nav"><text class="back">←</text><text class="nav-title">垂直阅读仓</text></view>
+<view class="container d">
+  <image class="hero" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1400&q=80" mode="aspectFill"/>
+  <view class="meta"><text>毕业设计</text><text>2026</text></view>
+  <view class="title">垂直阅读舱</view>
+  <view class="desc">本设计探究以公共图书馆的阅读空间为研究对象，提出垂直阅读舱的方案，以八角形单舱为基础单元，共享垂直服务核心为结构与服务框架。方案强调阅读、短时停留与轻度放松之间的顺畅切换。</view>
+  <view class="sec">01 / 研究洞察</view>
+  <view class="ins"><view class="card box"><view class="bh">声学隔离</view><view class="bp">78%的受访学生表示环境噪音是开放式图书馆中影响专注的首要因素。</view></view><view class="card box"><view class="bh">空间稀缺</view><view class="bp">城市校园面临着1:40的人均人学习座位与在校生比例，需要更高密度的解决方案。</view></view></view>
+  <view class="sec">02 / 系统构造</view><image class="img" src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80" mode="aspectFill"/>
+  <view class="sec">03 / CMF策略</view><view class="cmf"><view class="sw" style="background:#ded0b2"></view><view class="sw" style="background:#efeee8"></view><view class="sw" style="background:#8d7354"></view></view>
+  <view class="sec">04 / 最终渲染</view><image class="img" src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80" mode="aspectFill"/><image class="img tall" src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80" mode="aspectFill"/>
+</view>
