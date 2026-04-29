@@ -1,0 +1,7 @@
+<view class="nav"><text class="back">←</text><text class="nav-title">关于设计师</text></view>
+<view class="container">
+  <image class="banner" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1200&q=80" mode="aspectFill"/>
+  <view class="card p"><view class="n">王睿熙</view><view class="m">产品设计专业</view><view class="b">我叫王睿熙，本人有较强的学习能力，对待工作认真踏实，有独立完成项目的经验，抗压能力较强善于发现，并且能从容面对调整解决可能出现的问题。专业知识牢固，执行能力较强。</view><view class="btns"><view class="btn pri">联系我</view><view class="btn">下载简历</view></view></view>
+  <view class="h">工作经验</view><view class="row">AIGC/影视动画制作 · 2025.12 - 至今</view><view class="row">设计/策划宣传 · 2022.06 - 2022.09</view>
+  <view class="h">教育背景</view><view class="row">本科 / 产品设计专业 · 2022 - 2026</view>
+</view>
